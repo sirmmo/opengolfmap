@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-23T14:41:18.582Z",
+  "fetched_at": "2026-11-30T15:29:24.679Z",
   "source": "OpenStreetMap contributors via Overpass API",
   "license": "ODbL",
   "countries": [
@@ -11,6 +11,13 @@
       "features_url": "data/features/BA.geojson"
     },
     {
+      "iso": "BE",
+      "name": "Belgium",
+      "course_count": 97,
+      "feature_count": 10639,
+      "features_url": "data/features/BE.geojson"
+    },
+    {
       "iso": "CY",
       "name": "Cyprus",
       "course_count": 4,
@@ -18,31 +25,10 @@
       "features_url": "data/features/CY.geojson"
     },
     {
-      "iso": "CZ",
-      "name": "Czechia",
-      "course_count": 106,
-      "feature_count": 9116,
-      "features_url": "data/features/CZ.geojson"
-    },
-    {
-      "iso": "DK",
-      "name": "Denmark",
-      "course_count": 175,
-      "feature_count": 29832,
-      "features_url": "data/features/DK.geojson"
-    },
-    {
-      "iso": "EE",
-      "name": "Estonia",
-      "course_count": 6,
-      "feature_count": 1363,
-      "features_url": "data/features/EE.geojson"
-    },
-    {
       "iso": "ES",
       "name": "Spain",
-      "course_count": 436,
-      "feature_count": 41643,
+      "course_count": 437,
+      "feature_count": 42007,
       "features_url": "data/features/ES.geojson"
     },
     {
@@ -53,13 +39,6 @@
       "features_url": "data/features/FI.geojson"
     },
     {
-      "iso": "FR",
-      "name": "France",
-      "course_count": 641,
-      "feature_count": 69456,
-      "features_url": "data/features/FR.geojson"
-    },
-    {
       "iso": "GR",
       "name": "Greece",
       "course_count": 12,
@@ -67,46 +46,39 @@
       "features_url": "data/features/GR.geojson"
     },
     {
-      "iso": "HU",
-      "name": "Hungary",
-      "course_count": 10,
-      "feature_count": 922,
-      "features_url": "data/features/HU.geojson"
+      "iso": "HR",
+      "name": "Croatia",
+      "course_count": 9,
+      "feature_count": 822,
+      "features_url": "data/features/HR.geojson"
     },
     {
       "iso": "IE",
       "name": "Ireland",
       "course_count": 465,
-      "feature_count": 37580,
+      "feature_count": 37699,
       "features_url": "data/features/IE.geojson"
     },
     {
       "iso": "IS",
       "name": "Iceland",
       "course_count": 53,
-      "feature_count": 3293,
+      "feature_count": 3286,
       "features_url": "data/features/IS.geojson"
     },
     {
-      "iso": "LV",
-      "name": "Latvia",
-      "course_count": 11,
-      "feature_count": 638,
-      "features_url": "data/features/LV.geojson"
+      "iso": "MD",
+      "name": "Moldova",
+      "course_count": 2,
+      "feature_count": 9,
+      "features_url": "data/features/MD.geojson"
     },
     {
-      "iso": "NL",
-      "name": "Netherlands",
-      "course_count": 205,
-      "feature_count": 30790,
-      "features_url": "data/features/NL.geojson"
-    },
-    {
-      "iso": "PT",
-      "name": "Portugal",
-      "course_count": 79,
-      "feature_count": 7683,
-      "features_url": "data/features/PT.geojson"
+      "iso": "NO",
+      "name": "Norway",
+      "course_count": 96,
+      "feature_count": 12306,
+      "features_url": "data/features/NO.geojson"
     },
     {
       "iso": "RU",
@@ -123,25 +95,11 @@
       "features_url": "data/features/SK.geojson"
     },
     {
-      "iso": "SM",
-      "name": "San Marino",
-      "course_count": 0,
-      "feature_count": 1,
-      "features_url": "data/features/SM.geojson"
-    },
-    {
       "iso": "TR",
       "name": "Turkey",
       "course_count": 24,
-      "feature_count": 1119,
+      "feature_count": 1146,
       "features_url": "data/features/TR.geojson"
-    },
-    {
-      "iso": "UA",
-      "name": "Ukraine",
-      "course_count": 18,
-      "feature_count": 62,
-      "features_url": "data/features/UA.geojson"
     },
     {
       "iso": "VA",
